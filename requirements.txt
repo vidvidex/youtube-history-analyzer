@@ -1,2 +1,2 @@
-termcolor~=3.3.0
+termcolor~=3.4.0
 python-dateutil~=4.0.0
